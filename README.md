@@ -1,7 +1,5 @@
-<h3 align="center"> hi im nikko you can call me nik/nick or simon </h3>
-<p align="center"> i like call of duty, mortal kombat, boots (series) and more <sub> int with me </sub></p>
-<p align="center"> im open for c+h ok? ok </p>
-<p align="center"> bye </p>
+<h3 align="center"> driver + ken fictkin | or call me nick </h3>
+<p align="center"> i like call of duty, drive, half nelson, skins and more </p>
 
 <!--
 **lamentofnikko/lamentofnikko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
