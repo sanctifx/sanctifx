@@ -3,3 +3,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=stuntdriver&label=passengers&color=2f2f2f">
 </p>
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y3yrhzmvr64iqwfi3taa5xq3bm&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark">
+  </a>
+</p>
